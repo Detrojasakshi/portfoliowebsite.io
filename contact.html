@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Portfolio</title>
+    <meta name="description"
+        content="Get in touch to collaborate, discuss creative ideas, branding projects, or visual design needs.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="contact-page">
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Background Gradient -->
+    <div class="gradient-bg"></div>
+
+    <!-- Global Background Graphics -->
+    <div class="global-graphics">
+        <div class="graphic-orb orb-1"></div>
+        <div class="graphic-orb orb-3"></div>
+        <div class="graphic-shape shape-2"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text-simple">SD</span>
+            </a>
+            <div class="header-right">
+                <a href="index.html" class="btn-link">
+                    <span class="icon-arrow-left">←</span> BACK TO HOME
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="contact-hero-sec">
+            <div class="container">
+                <div class="contact-grid-main">
+
+                    <!-- Left Column: Intro & Info -->
+                    <div class="contact-info-col">
+                        <span class="contact-tagline">SAY HELLO</span>
+                        <h1 class="contact-title-main">Let's create<br>something<br><span
+                                class="font-serif italic">extraordinary</span></h1>
+                        <p class="contact-desc-main">
+                            Whether you have an upcoming project, want to discuss visual identity, or simply want to say
+                            hello — drop a message. Let's make ideas tangible.
+                        </p>
+
+                        <div class="contact-details-list">
+                            <div class="contact-detail-item">
+                                <span class="detail-label">Direct Mail</span>
+                                <a href="mailto:sakshidetroja@gmail.com" class="detail-link">sakshidetroja@gmail.com</a>
+                            </div>
+                            <div class="contact-detail-item">
+                                <span class="detail-label">Office Hours</span>
+                                <span class="detail-value">Mon — Fri, 10am — 6pm IST</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-social-grid">
+                            <a href="#" class="social-btn">Instagram</a>
+                            <a href="#" class="social-btn">Behance</a>
+                            <a href="#" class="social-btn">Dribbble</a>
+                            <a href="#" class="social-btn">LinkedIn</a>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Glassmorphic Form -->
+                    <div class="contact-form-col">
+                        <div class="form-wrapper-glass">
+                            <form id="portfolio-contact-form" class="contact-form" autocomplete="off">
+                                <div class="form-group">
+                                    <input type="text" id="form-name" class="form-input" placeholder=" " required>
+                                    <label for="form-name" class="form-label">Full Name</label>
+                                    <span class="form-line"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <input type="email" id="form-email" class="form-input" placeholder=" " required>
+                                    <label for="form-email" class="form-label">Email Address</label>
+                                    <span class="form-line"></span>
+                                </div>
+
+                                <div class="form-group select-group">
+                                    <select id="form-request-type" class="form-input form-select" required>
+                                        <option value="" disabled selected hidden></option>
+                                        <option value="Branding & Visual Identity">Branding & Visual Identity</option>
+                                        <option value="Digital & Social Media Design">Digital & Social Media Design</option>
+                                        <option value="Marketing & Advertising">Marketing & Advertising</option>
+                                        <option value="Web & UI/UX Design">Web & UI/UX Design</option>
+                                        <option value="Print & Packaging Design">Print & Packaging Design</option>
+                                        <option value="Collaboration / Project Proposal">Collaboration / Project Proposal</option>
+                                        <option value="Other Inquiry">Other Inquiry</option>
+                                    </select>
+                                    <label for="form-request-type" class="form-label">Request Type</label>
+                                    <span class="form-line"></span>
+                                    <span class="select-arrow">▼</span>
+                                </div>
+
+                                <div class="form-group">
+                                    <input type="text" id="form-subject" class="form-input" placeholder=" ">
+                                    <label for="form-subject" class="form-label">Subject (Optional)</label>
+                                    <span class="form-line"></span>
+                                </div>
+
+                                <div class="form-group msg-group">
+                                    <textarea id="form-message" class="form-input form-textarea" placeholder=" "
+                                        rows="4" required></textarea>
+                                    <label for="form-message" class="form-label">Your Message</label>
+                                    <span class="form-line"></span>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-submit-form">
+                                    SEND MESSAGE
+                                    <span class="icon-arrow-right">→</span>
+                                </button>
+                            </form>
+
+                            <!-- Success Modal / Overlay inside form box -->
+                            <div class="form-success-overlay">
+                                <div class="success-content">
+                                    <div class="success-icon-box">
+                                        <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+                                            <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none" />
+                                            <path class="checkmark-check" fill="none"
+                                                d="M14.1 27.2l7.1 7.2 16.7-16.8" />
+                                        </svg>
+                                    </div>
+                                    <h3>Message Received!</h3>
+                                    <p>Thank you, I will get back to you shortly.</p>
+                                    <button class="btn btn-primary btn-success-reset">SEND ANOTHER</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
